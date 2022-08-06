@@ -1,0 +1,1 @@
+> Wiki usada como documentação para definições de padrões e dicisões para esse projeto
