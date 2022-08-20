@@ -29,7 +29,7 @@ A escolhe para o ambiente _padrão_ do **App Engine** e não para o ambiente _fl
 
 ## Banco de Dados
 
-Solução de banco de dados utilizada será o **Cloud SQL**
+Solução de banco de dados utilizada será o **Cloud SQL** com uma instância do Posgress
  
 #### Referências
 - https://cloud.google.com/sql/mysql
