@@ -1,4 +1,4 @@
-### Cloud a ser utilizada
+## Cloud a ser utilizada
 Provedor de cloud escolhido foi a GCLOUD
 
 ### Ambiente de deploy
@@ -18,11 +18,18 @@ A escolhe para o ambiente _padrão_ do **App Engine** e não para o ambiente _fl
 - 28h/dia para instâncias de front-end (F1)
 - 9h/dia para instâncias de back-end (B1)
 
----
-
-### Referências
+#### Referências
 
 - https://cloud.google.com/appengine/docs/the-appengine-environments
 - https://cloud.google.com/appengine/docs/standard
 - https://cloud.google.com/appengine/docs/standard/php-gen2/runtime
 - https://stackoverflow.com/questions/52258053/why-choosing-google-kubernetes-engine-instead-of-google-appengine
+
+---
+
+## Banco de Dados
+
+Solução de banco de dados utilizada será o **Cloud SQL**
+ 
+#### Referências
+- https://cloud.google.com/sql/mysql
